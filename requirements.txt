@@ -9,4 +9,3 @@ sounddevice>=0.4            # /mic
 numpy>=1.26                 # /mic
 opencv-python-headless>=4.9 # /webcam
 pyttsx3>=2.90               # /tts
-pip install davey
