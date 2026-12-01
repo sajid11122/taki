@@ -1,0 +1,12 @@
+discord.py>=2.3
+python-dotenv>=1.0
+# --- optional features (each maps to a command; install what you need) ---
+Pillow>=10.0                # /screen
+cryptography>=41.0          # /browser
+pycaw>=20230407             # /vol
+comtypes>=1.2               # /vol
+sounddevice>=0.4            # /mic
+numpy>=1.26                 # /mic
+opencv-python-headless>=4.9 # /webcam
+pyttsx3>=2.90               # /tts
+pip install davey
